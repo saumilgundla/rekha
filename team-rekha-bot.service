@@ -1,0 +1,14 @@
+[Unit]
+Description=Team Rekha Telegram Bot
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/team-rekha-bot
+Environment="PYTHONUNBUFFERED=1"
+ExecStart=/opt/team-rekha-bot/.venv/bin/python /opt/team-rekha-bot/bot.py
+Restart=always
+User=www-data
+Group=www-data
+
+[Install]
+WantedBy=multi-user.target
